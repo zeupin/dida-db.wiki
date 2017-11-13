@@ -9,5 +9,5 @@
 - [Query](api-Query)
 - [Builder](api-Builder)
 - [SchemaInfo](api-SchemaInfo)
-- [DataSet](api/DataSet)
+- [DataSet](api-DataSet)
 - [Util](api-Util)

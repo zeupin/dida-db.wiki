@@ -37,17 +37,17 @@ composer update
 
 | 类名 | 说明
 |---|---
-| [Dida\Db\Db](api-Db.md)                  | 入口主类，作为数据库容器，负责对应的数据库功能实现。
-| [Dida\Db\Connection](api-Connection.md)  | 负责和数据库进行物理连接，并管理相应的PDO对象。
-| [Dida\Db\DataSet](api-DataSet.md)   	   | 对查询类结果集的各种处理。
-| [Dida\Db\Query](api-Query.md) 	         | 负责根据客户意图，给出想要的结果。
-| [Dida\Db\Builder](api-Builder.md) 	     | 负责将给出的tasklist编译成对应的SQL表达式和参数数组。
-| [Dida\Db\SchemaInfo](api-SchemaInfo.md)  | 负责读取数据库和数据表的元信息，供Query和Builder使用。
-| [Dida\Db\Util](api-Util.md) 	           | 一些实用工具的集合。
+| [Dida\Db\Db](api-Db)                  | 入口主类，作为数据库容器，负责对应的数据库功能实现。
+| [Dida\Db\Connection](api-Connection)  | 负责和数据库进行物理连接，并管理相应的PDO对象。
+| [Dida\Db\Query](api-Query) 	         | 负责根据客户意图，给出想要的结果。
+| [Dida\Db\Builder](api-Builder) 	     | 负责将给出的tasklist编译成对应的SQL表达式和参数数组。
+| [Dida\Db\SchemaInfo](api-SchemaInfo)  | 负责读取数据库和数据表的元信息，供Query和Builder使用。
+| [Dida\Db\DataSet](api-DataSet)   	   | 对查询类结果集的各种处理。
+| [Dida\Db\Util](api-Util) 	           | 一些实用工具的集合。
 
 ## 几种典型的配置文件
 
-[典型的数据库配置文件](conf.md)
+[典型的数据库配置文件](conf-db)
 
 ## 作者
 
