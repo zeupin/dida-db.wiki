@@ -1,12 +1,13 @@
 ## 配置
 
-[典型数据库配置](conf-db.md)
+[典型数据库配置](conf-db)
 
 ## API
 
-- [Db](api-Db.md)
-- [Connection](api-Connection.md)
-- [Query](api-Query.md)
-- [Builder](api-Builder.md)
-- [SchemaInfo](api-SchemaInfo.md)
-- [Util](api-Util.md)
+- [Db](api-Db)
+- [Connection](api-Connection)
+- [Query](api-Query)
+- [Builder](api-Builder)
+- [SchemaInfo](api-SchemaInfo)
+- [DataSet](api/DataSet)
+- [Util](api-Util)
